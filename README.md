@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="calabacita_logo3.png"
+  <img src="logo_refactoring.png"
        alt="AYP Blog Backend logo"
        width="400">
 </div>
